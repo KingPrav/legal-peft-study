@@ -1,0 +1,18 @@
+# Study-scale runs on an A100 (40/80 GB) or similar: Llama-3.1-8B.
+# Requires accepting the Llama license on Hugging Face and `huggingface-cli login`.
+# Vary method / rank / quant_bits / seed with --set overrides.
+model_name: meta-llama/Llama-3.1-8B
+method: lora
+rank: 8
+quant_bits: 16
+max_length: 512
+doc_stride: 128
+train_subset: null
+eval_subset: null
+neg_ratio: 1.0
+epochs: 1
+batch_size: 8
+grad_accum_steps: 2
+learning_rate: 2.0e-4
+gradient_checkpointing: true
+output_dir: results

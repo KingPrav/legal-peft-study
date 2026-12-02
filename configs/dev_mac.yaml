@@ -1,0 +1,19 @@
+# Local development on an Apple Silicon Mac (MPS) or CPU.
+# Small model, 16-bit only (bitsandbytes 4/8-bit needs an NVIDIA GPU).
+# Purpose: check the pipeline end to end quickly. Numbers from this config
+# are NOT part of the study.
+model_name: Qwen/Qwen2.5-0.5B
+method: lora
+rank: 8
+quant_bits: 16
+max_length: 384
+doc_stride: 128
+train_subset: 200
+eval_subset: 50
+neg_ratio: 1.0
+epochs: 1
+batch_size: 4
+grad_accum_steps: 1
+learning_rate: 2.0e-4
+gradient_checkpointing: true
+output_dir: results/dev

@@ -1,0 +1,17 @@
+# Free Colab T4 (16 GB, no bf16 -> fp16 compute chosen automatically).
+# QLoRA (4-bit) on a 1.5B model: a full, quick end-to-end check on CUDA.
+model_name: Qwen/Qwen2.5-1.5B
+method: lora
+rank: 8
+quant_bits: 4
+max_length: 512
+doc_stride: 128
+train_subset: 2000
+eval_subset: 400
+neg_ratio: 1.0
+epochs: 1
+batch_size: 4
+grad_accum_steps: 4
+learning_rate: 2.0e-4
+gradient_checkpointing: true
+output_dir: results
