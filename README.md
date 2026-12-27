@@ -4,6 +4,8 @@ A controlled comparison of parameter-efficient fine-tuning methods for extractiv
 question answering over legal contracts, using the
 [CUAD](https://huggingface.co/datasets/theatticusproject/cuad-qa) dataset.
 
+**Status: work in progress.** The training pipeline is built and tested. Full evaluation and experiment runs are next (see the [roadmap](#roadmap)), so there are no results yet.
+
 The study compares accuracy against cost (peak GPU memory and training time) along
 three factors:
 
